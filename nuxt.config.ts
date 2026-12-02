@@ -34,6 +34,9 @@ export default defineNuxtConfig({
   app: {
     baseURL: '/SkyWayFlight/',
     head: {
+      link: [
+        {rel: 'icon', type: "image/png", href: "favicon.png"}
+      ],
       htmlAttrs: {
         lang: 'ru',
       },
