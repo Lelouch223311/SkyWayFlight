@@ -32,6 +32,7 @@ export default defineNuxtConfig({
     ],
   },
   app: {
+    baseURL: '/SkyWayFlight/',
     head: {
       htmlAttrs: {
         lang: 'ru',
